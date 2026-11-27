@@ -1,0 +1,5 @@
+[component]
+name = "SigmaOS-genoffice-markdown"
+version = "0.1.0"
+category = "productivity"
+description = "SigmaOS GenOffice — Markdown editor component"
