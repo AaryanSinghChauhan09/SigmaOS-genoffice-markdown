@@ -1,6 +1,6 @@
 ---
 name: sigmaos-genoffice-markdown-maintenance
-description: Maintain SigmaOS-genoffice-markdown (system): SigmaOS GenOffice — Markdown editor component
+description: "Maintain SigmaOS-genoffice-markdown (system): SigmaOS GenOffice — Markdown editor component"
 ---
 
 # SigmaOS-genoffice-markdown Maintenance & Parity Skill
