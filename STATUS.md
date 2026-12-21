@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS GenOffice — Markdown editor component
+- **Description:** GenOffice Markdown editor library
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-genoffice-markdown` · Version `0.1.0` · Kind `office` · Category `productivity`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
