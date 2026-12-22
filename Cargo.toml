@@ -3,7 +3,7 @@ name = "sigmaos_genoffice_markdown"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS GenOffice — Markdown editor component"
+description = "GenOffice Markdown editor library"
 
 [[bin]]
 name = "genoffice-md"
