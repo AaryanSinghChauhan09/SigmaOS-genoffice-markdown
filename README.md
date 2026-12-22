@@ -1,6 +1,6 @@
 # SigmaOS-genoffice-markdown
 
-- **Description:** SigmaOS GenOffice — Markdown editor component
+- **Description:** GenOffice Markdown editor library
 - **Language:** Rust · **Maturity:** implemented
 - **Implementation:** Rust crate — 2 source file(s), ~386 non-empty LOC
 - **Tests:** none detected
