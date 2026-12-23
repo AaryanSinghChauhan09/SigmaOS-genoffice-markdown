@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-genoffice-markdown"
 version = "0.1.0"
-category = "productivity"
+category = "Office"
 description = "GenOffice Markdown editor library"
 language = "rust"
 license = "GPL-3.0-or-later"
